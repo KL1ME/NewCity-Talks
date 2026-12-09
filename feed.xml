@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>CITY TALKS</title>
+    <link>https://kl1me.github.io/NewCity-Talks/</link>
+    <description>Ανεξάρτητη επιθεώρηση για την Τοπική Αυτοδιοίκηση και τις Έξυπνες Πόλεις.</description>
+    <language>el</language>
+    <lastBuildDate>Wed, 10 Dec 2025 09:00:00 +0000</lastBuildDate>
+    <atom:link href="https://kl1me.github.io/NewCity-Talks/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>HARMONIA: Η νέα ψηφιακή πλατφόρμα για την προστασία του Πειραιά</title>
+      <link>https://kl1me.github.io/NewCity-Talks/arthro-harmonia.html</link>
+      <guid isPermaLink="true">https://kl1me.github.io/NewCity-Talks/arthro-harmonia.html</guid>
+      <pubDate>Wed, 10 Dec 2025 09:00:00 +0000</pubDate>
+      <dc:creator>City Talks</dc:creator>
+      <category>Smart Cities</category>
+      <description>Το ευρωπαϊκό έργο HARMONIA δίνει στον Δήμο Πειραιά μια ψηφιακή πλατφόρμα που χαρτογραφεί «αόρατους» περιβαλλοντικούς κινδύνους και ένα «Κλιματικό Διαβατήριο» για μια πιο ανθεκτική πόλη.</description>
+      <enclosure url="https://kl1me.github.io/NewCity-Talks/public/article-images/harmonia/Harmonia-Press.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>ΠΕΠ Αττικής — Επιδότηση έως 60-65%</title>
+      <link>https://kl1me.github.io/NewCity-Talks/arthro-pep-attikis.html</link>
+      <guid isPermaLink="true">https://kl1me.github.io/NewCity-Talks/arthro-pep-attikis.html</guid>
+      <pubDate>Fri, 06 Jun 2025 09:00:00 +0000</pubDate>
+      <dc:creator>City Talks</dc:creator>
+      <category>Opinions</category>
+      <description>ΠΕΠ Αττικής: νέα Δράση ενίσχυσης παραγωγικών επενδύσεων με επιδότηση έως 60-65% για Πολύ Μικρές και Μικρές Επιχειρήσεις. Στόχος, προϋποθέσεις, επιλέξιμες δαπάνες και ημερομηνίες υποβολής.</description>
+      <enclosure url="https://kl1me.github.io/NewCity-Talks/public/article-images/pep-attikis-60-65/unnamed-1.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Διαχείριση Νερού</title>
+      <link>https://kl1me.github.io/NewCity-Talks/arthro-diaxeirisi-nerou.html</link>
+      <guid isPermaLink="true">https://kl1me.github.io/NewCity-Talks/arthro-diaxeirisi-nerou.html</guid>
+      <pubDate>Sun, 09 Feb 2025 09:00:00 +0000</pubDate>
+      <dc:creator>Πάττη Πασχαλίδου</dc:creator>
+      <category>Opinions</category>
+      <description>Διαχείριση Νερού: αειφορική διαχείριση υδατικών πόρων, κλιματική αλλαγή, αντιπλημμυρική προστασία και το μέλλον των Δ.Ε.Υ.Α. απέναντι στις αναγκαστικές συνενώσεις. Άρθρο της Πάττης Πασχαλίδου.</description>
+      <enclosure url="https://kl1me.github.io/NewCity-Talks/public/article-images/diaxeirisi-nerou/DiaxeirisiNerou.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Έξυπνοι Δήμοι &amp; Ψηφιακή Δημόσια Υγεία</title>
+      <link>https://kl1me.github.io/NewCity-Talks/arthro-eksypnoi-dimoi.html</link>
+      <guid isPermaLink="true">https://kl1me.github.io/NewCity-Talks/arthro-eksypnoi-dimoi.html</guid>
+      <pubDate>Wed, 08 Jan 2025 09:00:00 +0000</pubDate>
+      <dc:creator>Ιωάννης Καραγιάννης</dc:creator>
+      <category>Smart Cities</category>
+      <description>Ο Ιωάννης Καραγιάννης (ΗΔΙΚΑ Α.Ε.) για τους Έξυπνους Δήμους και την ψηφιακή δημόσια υγεία: ηλεκτρονικός φάκελος υγείας, «έξυπνα» νοσοκομεία, πρόληψη και ο ρόλος της τοπικής αυτοδιοίκησης στην ψηφιακή εγγραμματοσύνη υγείας.</description>
+      <enclosure url="https://kl1me.github.io/NewCity-Talks/public/featured/HealthData.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Πολεοδομία και Δήμοι</title>
+      <link>https://kl1me.github.io/NewCity-Talks/arthro-poleodomia.html</link>
+      <guid isPermaLink="true">https://kl1me.github.io/NewCity-Talks/arthro-poleodomia.html</guid>
+      <pubDate>Tue, 31 Dec 2024 09:00:00 +0000</pubDate>
+      <dc:creator>Θεοδόσης Χατζηιωαννίδης</dc:creator>
+      <category>Opinions</category>
+      <description>Πολεοδομία και Δήμοι: η απόφαση του ΣτΕ για τον ΝΟΚ, η υποστελέχωση των Υπηρεσιών Δόμησης και γιατί η τοπική ανάπτυξη είναι, πάνω απ&#x27; όλα, τοπική υπόθεση. Άρθρο του Θεοδόση Χατζηιωαννίδη.</description>
+      <enclosure url="https://kl1me.github.io/NewCity-Talks/public/featured/poleodomia.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Η Πολιτική και οι Πολιτικοί</title>
+      <link>https://kl1me.github.io/NewCity-Talks/arthro-politiki.html</link>
+      <guid isPermaLink="true">https://kl1me.github.io/NewCity-Talks/arthro-politiki.html</guid>
+      <pubDate>Thu, 09 May 2024 09:00:00 +0000</pubDate>
+      <dc:creator>Πάττη Πασχαλίδου</dc:creator>
+      <category>Opinions</category>
+      <description>Η Πολιτική και οι Πολιτικοί: όταν οι αιρετοί ασχολούνται με την εικόνα τους και την επανεκλογή τους αντί για την ουσία. Άρθρο της Πάττης Πασχαλίδου ενόψει των ευρωεκλογών.</description>
+      <enclosure url="https://kl1me.github.io/NewCity-Talks/public/article-images/i-politiki-kai-oi-politikoi/politics.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Τέλος στην ταφή απορριμμάτων</title>
+      <link>https://kl1me.github.io/NewCity-Talks/arthro-telos-tafi.html</link>
+      <guid isPermaLink="true">https://kl1me.github.io/NewCity-Talks/arthro-telos-tafi.html</guid>
+      <pubDate>Wed, 01 May 2024 09:00:00 +0000</pubDate>
+      <dc:creator>Δημήτρης Πατσιαρίκας</dc:creator>
+      <category>Smart Cities</category>
+      <description>Τέλος στην ταφή απορριμμάτων: η Ελλάδα κατέχει ένα από τα υψηλότερα ποσοστά ταφής στην ΕΕ. Χωριστή συλλογή, ενεργειακή αξιοποίηση βιοαποβλήτων και βιώσιμη διαχείριση για τους ΟΤΑ. Άρθρο του Δημήτρη Πατσιαρίκα.</description>
+      <enclosure url="https://kl1me.github.io/NewCity-Talks/public/article-images/telos-stin-tafi-aporrimmatwn/Sustainable-Waste-Management.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Το λεξιλόγιο ενός αυτοδιοικητικού ανθρώπου</title>
+      <link>https://kl1me.github.io/NewCity-Talks/arthro-leksilogio.html</link>
+      <guid isPermaLink="true">https://kl1me.github.io/NewCity-Talks/arthro-leksilogio.html</guid>
+      <pubDate>Fri, 19 Apr 2024 09:00:00 +0000</pubDate>
+      <dc:creator>Εύη Λάππα</dc:creator>
+      <category>Opinions</category>
+      <description>Αυτοτέλεια, οργάνωση, αποτελεσματικότητα, πόροι: το καθημερινό λεξιλόγιο ενός αυτοδιοικητικού ανθρώπου και η μάχη με τις διαχρονικές παθογένειες της Τοπικής Αυτοδιοίκησης. Άρθρο της Εύης Λάππα.</description>
+      <enclosure url="https://kl1me.github.io/NewCity-Talks/public/article-images/to-leksilogio-enos-aftodioikitikoy/to-lexilogio.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Υποστελέχωση των ΟΤΑ — Προσλήψεις μόνο στα χαρτιά</title>
+      <link>https://kl1me.github.io/NewCity-Talks/arthro-proslipseis.html</link>
+      <guid isPermaLink="true">https://kl1me.github.io/NewCity-Talks/arthro-proslipseis.html</guid>
+      <pubDate>Tue, 09 Apr 2024 09:00:00 +0000</pubDate>
+      <dc:creator>Μπέττυ Μπουρουτζή</dc:creator>
+      <category>Opinions</category>
+      <description>Υποστελέχωση των ΟΤΑ: γιατί οι προσλήψεις στους Δήμους μένουν στα χαρτιά, τι φταίει στη διαδικασία του ΑΣΕΠ και ποιες αλλαγές χρειάζονται. Άρθρο της Μπέττυς Μπουρουτζή, Γεν. Γραμματέα Δήμου Χαλκηδόνος.</description>
+      <enclosure url="https://kl1me.github.io/NewCity-Talks/public/article-images/proslipseis-mono-sta-xartia/prosleipseis.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Οι μετατάξεις και η κινητικότητα στους Δήμους</title>
+      <link>https://kl1me.github.io/NewCity-Talks/arthro-metatakseis.html</link>
+      <guid isPermaLink="true">https://kl1me.github.io/NewCity-Talks/arthro-metatakseis.html</guid>
+      <pubDate>Fri, 29 Mar 2024 09:00:00 +0000</pubDate>
+      <dc:creator>Θεοδόσης Χατζηιωαννίδης</dc:creator>
+      <category>Opinions</category>
+      <description>Οι μετατάξεις και η κινητικότητα στους Δήμους: πώς η αποψίλωση επιστημονικού προσωπικού, από τον Καποδίστρια ώς σήμερα, αποδυναμώνει την τοπική αυτοδιοίκηση. Άρθρο του Θεοδόση Χατζηιωαννίδη.</description>
+      <enclosure url="https://kl1me.github.io/NewCity-Talks/public/article-images/oi-metatakseis-kai-i-kinitikotita-stous-dimous-2024/local-hr.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Ο Πράσινος Τουρισμός ως μοχλός τοπικής ανάπτυξης</title>
+      <link>https://kl1me.github.io/NewCity-Talks/arthro-prasinos-tourismos.html</link>
+      <guid isPermaLink="true">https://kl1me.github.io/NewCity-Talks/arthro-prasinos-tourismos.html</guid>
+      <pubDate>Fri, 29 Mar 2024 09:00:00 +0000</pubDate>
+      <dc:creator>Δημήτρης Πατσιαρίκας</dc:creator>
+      <category>Smart Cities</category>
+      <description>Ο Δήμος Δίου-Ολύμπου, στους πρόποδες του μυθικού Ολύμπου, υλοποιεί δράσεις Πράσινου Τουρισμού: έξυπνα συστήματα μέτρησης αέρα, ηλεκτρικά ποδήλατα, κυκλική οικονομία και το πρόγραμμα CLIMAAX. Άρθρο του Δημήτρη Πατσιαρίκα.</description>
+      <enclosure url="https://kl1me.github.io/NewCity-Talks/public/article-images/o-prasinos-tourismos-ws-moxlos-topikis-anaptyksis/dimos-dios.jpg" type="image/jpeg" length="0" />
+    </item>
+  </channel>
+</rss>

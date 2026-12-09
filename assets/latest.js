@@ -37,7 +37,7 @@
       /* — Το τελευταίο άρθρο ως ΠΕΡΙΕΧΟΜΕΝΟ: κάρτα με κουμπί «Διάβασέ το», πάντα ορατή, αμέσως μετά το hero — */
       var hero=document.querySelector('.hero'); if(!hero) return;
       if(document.querySelector('.new-lead')) return;                 // μην μπει 2 φορές
-      var img=latest.image||'public/featured/poleodomia.jpg';
+      var img=latest.image||'public/featured/poleodomia.webp';
       var kick=fresh
         ? '<span class="nl-dot" aria-hidden="true"></span> Νέο άρθρο · '+latest.category
         : 'Τελευταίο άρθρο · '+latest.category;

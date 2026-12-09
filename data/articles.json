@@ -9,7 +9,7 @@
       "date": "2025-12-10",
       "url": "arthro-harmonia.html",
       "matchText": "HARMONIA",
-      "image": "public/article-images/harmonia/Harmonia-Press.jpg",
+      "image": "public/article-images/harmonia/Harmonia-Press.webp",
       "excerpt": "Έργο «Ορίζοντας 2020»: μια εξελιγμένη ψηφιακή πλατφόρμα θωρακίζει τον Πειραιά απέναντι στις κλιματικές και περιβαλλοντικές πιέσεις, προστατεύοντας την πόλη και την υγεία των κατοίκων."
     },
     {
@@ -19,7 +19,7 @@
       "author": "City Talks",
       "date": "2025-06-06",
       "url": "arthro-pep-attikis.html",
-      "image": "public/article-images/pep-attikis-60-65/unnamed-1.jpg",
+      "image": "public/article-images/pep-attikis-60-65/unnamed-1.webp",
       "excerpt": "Ενίσχυση παραγωγικών επενδύσεων για την προσαρμογή, τον εκσυγχρονισμό και την ανάκαμψη, με επιδότηση που φτάνει έως και 60-65%."
     },
     {
@@ -29,7 +29,7 @@
       "author": "Πάττη Πασχαλίδου",
       "date": "2025-02-09",
       "url": "arthro-diaxeirisi-nerou.html",
-      "image": "public/article-images/diaxeirisi-nerou/DiaxeirisiNerou.jpg",
+      "image": "public/article-images/diaxeirisi-nerou/DiaxeirisiNerou.webp",
       "excerpt": "Οι υδάτινοι πόροι ως παράγοντας ανάπτυξης και ποιότητας ζωής — ένα στοίχημα που δεν πρέπει να χαθεί."
     },
     {
@@ -39,7 +39,7 @@
       "author": "Ιωάννης Καραγιάννης",
       "date": "2025-01-08",
       "url": "arthro-eksypnoi-dimoi.html",
-      "image": "public/featured/HealthData.jpg",
+      "image": "public/featured/HealthData.webp",
       "excerpt": "Η αξιοποίηση της τεχνολογίας αναβαθμίζει τις υπηρεσίες δημόσιας υγείας — ΗΔΙΚΑ και Ταμείο Ανάκαμψης."
     },
     {
@@ -49,7 +49,7 @@
       "author": "Θεοδόσης Χατζηιωαννίδης",
       "date": "2024-12-31",
       "url": "arthro-poleodomia.html",
-      "image": "public/featured/poleodomia.jpg",
+      "image": "public/featured/poleodomia.webp",
       "excerpt": "Τοπική υπόθεση η ανάπτυξη: η απόφαση του ΣτΕ για τον ΝΟΚ και η υποστελέχωση των Υπηρεσιών Δόμησης."
     },
     {
@@ -59,7 +59,7 @@
       "author": "Δημήτρης Πατσιαρίκας",
       "date": "2024-05-01",
       "url": "arthro-telos-tafi.html",
-      "image": "public/article-images/telos-stin-tafi-aporrimmatwn/Sustainable-Waste-Management.jpg",
+      "image": "public/article-images/telos-stin-tafi-aporrimmatwn/Sustainable-Waste-Management.webp",
       "excerpt": "Η Ελλάδα θάβει ~80% των απορριμμάτων της — επενδύσεις στη βιώσιμη διαχείριση τώρα."
     }
   ]

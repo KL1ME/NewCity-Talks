@@ -23,7 +23,7 @@
     font-family:var(--sans);font-size:17px;line-height:1.6;
     -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
   }
-  img{max-width:100%;display:block;}
+  img{max-width:100%;height:auto;display:block;}
   a{color:inherit;text-decoration:none;}
   ::selection{background:var(--accent);color:var(--white);}
 
@@ -96,7 +96,7 @@
   .nav-cta{grid-column:3;justify-self:end;display:flex;align-items:center;gap:14px;}
   .nav-mobile-cta,.nav-mobile-foot{display:none;}
   .nav-scroll-logo{display:flex;align-items:center;gap:9px;font-family:var(--serif);font-weight:700;font-size:18px;letter-spacing:-.01em;}
-  .nav-scroll-logo img{height:24px;}
+  .nav-scroll-logo img{height:24px;width:auto;}
   @media(max-width:980px){
     .navlinks{position:fixed;top:0;right:0;height:100vh;width:min(82vw,340px);background:var(--ink);color:var(--paper);
       flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:0;padding:88px 32px 32px;
@@ -296,7 +296,7 @@
   /* ---------- FOOTER ---------- */
   footer{background:var(--ink);color:var(--paper);padding:clamp(48px,5vw,72px) 0 0;}
   .foot-top{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px;padding-bottom:48px;border-bottom:1px solid rgba(247,243,233,.18);}
-  .foot-brand img{height:42px;margin-bottom:20px;}
+  .foot-brand img{height:42px;width:auto;margin-bottom:20px;}
   .foot-brand p{color:#bcb19c;font-size:14.5px;line-height:1.6;max-width:34ch;}
   .foot-brand .foot-mail{display:inline-flex;align-items:center;gap:8px;margin-top:18px;font-family:var(--mono);font-size:13px;letter-spacing:.04em;color:var(--paper);border-bottom:1px solid var(--accent);padding-bottom:3px;}
   .foot-brand .foot-mail:hover{color:#e8a092;}
@@ -399,7 +399,7 @@
     .masthead-inner{grid-template-columns:auto auto;justify-content:space-between;gap:12px;padding:14px 0;}
     .mast-edition{display:none;}
     .mast-logo{justify-content:flex-start;}
-    .mast-logo img{height:38px;}
+    .mast-logo img{height:38px;width:auto;}
   }
   @media(max-width:560px){
     .hero h1{font-size:clamp(30px,8.4vw,44px);overflow-wrap:break-word;}
