@@ -97,3 +97,51 @@ footer{background:var(--panel);border-top:1px solid var(--line)}
 @media (prefers-reduced-motion:reduce){
   .ct-nav .navlinks{transition:none}
 }
+
+/* =====================================================================
+   READING MODE (article pages): the article body sits on warm "paper".
+   .art-paper re-scopes the colour tokens, so every component inside it
+   (text, pull quotes, author box, share buttons) turns dark-on-light.
+   <html data-read="dark"> (the reader's choice, see assets/reading.js)
+   switches back to the purple night look.
+   ===================================================================== */
+:root{--read-ink:rgba(245,241,247,.86);--sheet:#f6f2ec}
+.art-body p{color:var(--read-ink)}
+.art-related{border-top:1px solid var(--line)}
+
+html:not([data-read="dark"]) .art-paper{
+  --ink:#231b2c;--ink-soft:#4d4456;--ink-mute:#776e80;--read-ink:#2a2233;
+  --line:rgba(35,27,44,.13);--line-strong:rgba(35,27,44,.34);
+  --accent:#6C2C91;--accent-dark:#51206E;--paper-2:#ede6dc;--white:#fffdf9;
+  position:relative;color:var(--ink);background:var(--sheet);
+  /* full-bleed band without extra markup */
+  box-shadow:0 0 0 100vmax var(--sheet);clip-path:inset(0 -100vmax);
+  /* the band starts behind the lower part of the hero photo */
+  margin-top:calc(-1 * clamp(60px,10vw,140px));padding-top:clamp(60px,10vw,140px);
+  padding-bottom:clamp(48px,6vw,84px)}
+html:not([data-read="dark"]) .art-paper ::selection{background:#6C2C91;color:#fff}
+html:not([data-read="dark"]) .art-paper .art-bio{background:#fffdf9;border-color:var(--line)}
+html:not([data-read="dark"]) .art-paper .art-body p.dropcap-art::first-letter,
+html:not([data-read="dark"]) .art-paper .art-body p.dropcap::first-letter{color:#6C2C91}
+.art-hero{position:relative;z-index:1}
+.art-hero figure{background:transparent}
+html:not([data-read="dark"]) .art-hero figcaption{color:#776e80}
+
+/* reading toggle */
+.read-toggle{position:fixed;right:clamp(14px,2.4vw,28px);bottom:clamp(14px,2.4vw,28px);z-index:70;
+  display:inline-flex;align-items:center;gap:9px;padding:10px 16px 10px 13px;border-radius:999px;
+  background:#1a0f28;color:#f5f1f7;border:1px solid rgba(245,241,247,.22);
+  font:500 13px/1 var(--sans);letter-spacing:.01em;cursor:pointer;
+  box-shadow:0 14px 34px -12px rgba(20,11,31,.55);
+  opacity:0;transform:translateY(12px);pointer-events:none;transition:opacity .4s ease,transform .4s ease,background .3s}
+.read-toggle.show{opacity:1;transform:none;pointer-events:auto}
+.read-toggle:hover{background:#2e1d44}
+.read-toggle:focus-visible{outline:2px solid #c9a2ec;outline-offset:3px}
+.read-toggle .rt-ic{width:16px;height:16px;border-radius:50%;border:1.5px solid currentColor;
+  background:linear-gradient(90deg,currentColor 50%,transparent 50%)}
+@media(max-width:560px){.read-toggle{width:42px;height:42px;padding:0;justify-content:center}.read-toggle .rt-l{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}}
+@media (prefers-reduced-motion:reduce){.read-toggle{transition:none}}
+html:not([data-read="dark"]) .art-paper{--ink-mute:#655c6f}
+html:not([data-read="dark"]) .art-hero figcaption{color:#5f5669}
+/* dark call-out cards inside the paper keep the light accent */
+.art-paper .art-feature-quote{--accent:#c9a2ec;border-radius:10px}

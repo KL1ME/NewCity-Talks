@@ -141,7 +141,8 @@
     .art-byline .ab-sep{display:none;}
   }
 </style>
-<link rel="stylesheet" href="assets/night.css?v=4" />
+<script>try{if(localStorage.getItem("ct-read")==="dark")document.documentElement.setAttribute("data-read","dark")}catch(e){}</script>
+<link rel="stylesheet" href="assets/night.css?v=7" />
 </head>
 <body>
 <a class="skip" href="#main">Μετάβαση στο περιεχόμενο</a>
@@ -205,7 +206,7 @@
 </div>
 
 <!-- ARTICLE BODY -->
-<div class="art-wrap">
+<div class="art-wrap art-paper">
   <div class="art-layout">
     <article class="art-main">
       <div class="art-body">
@@ -451,5 +452,7 @@
     syncInert();
   })();
 </script>
+<button class="read-toggle" type="button"><span class="rt-ic" aria-hidden="true"></span><span class="rt-l">Σκούρο φόντο</span></button>
+<script src="assets/reading.js?v=1" defer></script>
 </body>
 </html>
