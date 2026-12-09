@@ -30,7 +30,7 @@ SITE_NAME = "CITY TALKS"
 SITE_DESC = "Ανεξάρτητη επιθεώρηση για την Τοπική Αυτοδιοίκηση και τις Έξυπνες Πόλεις."
 DEFAULT_IMAGE = "public/hero/city-talks-04-urban-smart-cities.jpg"
 LOGO = "public/logo/city-talks-logo-purple.png"
-THEME = "#6C2C91"
+THEME = "#241636"
 
 MONTHS = {
     "Ιανουαρίου": 1, "Φεβρουαρίου": 2, "Μαρτίου": 3, "Απριλίου": 4,

@@ -7,7 +7,7 @@
 <meta name="description" content="Τα podcasts του CITY TALKS έρχονται σύντομα: ηχογραφημένοι διάλογοι για την Τοπική Αυτοδιοίκηση και τις Έξυπνες Πόλεις. Άφησε το email σου για να μάθεις πρώτος πότε βγαίνει το πρώτο επεισόδιο." />
 <!-- seo:start -->
 <link rel="canonical" href="https://kl1me.github.io/NewCity-Talks/podcasts.html" />
-<meta name="theme-color" content="#6C2C91" />
+<meta name="theme-color" content="#241636" />
 <link rel="alternate" type="application/rss+xml" title="CITY TALKS" href="https://kl1me.github.io/NewCity-Talks/feed.xml" />
 <meta property="og:site_name" content="CITY TALKS" />
 <meta property="og:locale" content="el_GR" />
@@ -25,36 +25,36 @@
 <link rel="icon" type="image/png" href="public/logo/city-talks-mark-purple.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;0,9..144,900;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="assets/site.css?v=8" />
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@200;300;400;500&amp;family=Noto+Serif:ital,wght@0,400;0,500;1,400&amp;family=Noto+Serif+Display:ital,wght@1,300;1,400&amp;display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/site.css?v=9" />
 <style>
   /* ---------- PODCASTS PAGE (coming soon, page-scoped) ---------- */
-  .pod-pagehead{border-bottom:3px double var(--ink);padding:clamp(40px,5vw,72px) 0 clamp(34px,4vw,52px);}
+  .pod-pagehead{border-bottom:1px solid var(--line);padding:clamp(40px,5vw,72px) 0 clamp(34px,4vw,52px);}
   .pod-pagehead .ph-kicker{margin-bottom:20px;}
   .pod-pagehead h1{font-size:clamp(44px,7vw,92px);font-weight:600;line-height:.96;letter-spacing:-.02em;}
   .pod-pagehead h1 em{font-style:italic;color:var(--accent);font-weight:500;}
-  .pod-pagehead .ph-standfirst{font-family:var(--serif);font-style:italic;font-size:clamp(18px,2.1vw,25px);color:var(--ink-soft);max-width:40ch;line-height:1.34;margin:18px 0 0;}
+  .pod-pagehead .ph-standfirst{font-family:var(--display);font-style:italic;font-size:clamp(18px,2.1vw,25px);color:var(--ink-soft);max-width:40ch;line-height:1.34;margin:18px 0 0;}
 
   /* coming-soon panel */
   .pod-soon{padding:clamp(48px,6vw,80px) 0 0;}
-  .pod-soon-panel{position:relative;border:1px solid var(--ink);background:var(--ink);color:var(--paper);overflow:hidden;padding:clamp(40px,6vw,84px) clamp(26px,5vw,72px);}
+  .pod-soon-panel{position:relative;border:1px solid var(--line-strong);background:var(--panel);color:var(--on-panel);overflow:hidden;padding:clamp(40px,6vw,84px) clamp(26px,5vw,72px);}
   .pod-soon-panel .ps-bg{position:absolute;inset:0;z-index:0;}
-  .pod-soon-panel .ps-bg img{width:100%;height:100%;object-fit:cover;opacity:.16;filter:grayscale(.4) contrast(1.05);}
-  .pod-soon-panel::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(135deg,rgba(108,44,145,.5),rgba(22,19,15,.62));mix-blend-mode:multiply;}
+  .pod-soon-panel .ps-bg img{width:100%;height:100%;object-fit:cover;opacity:.16;filter:none;}
+  .pod-soon-panel::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(135deg,rgba(108,44,145,.5),rgba(20,11,31,.62));mix-blend-mode:multiply;}
   .pod-soon-inner{position:relative;z-index:2;max-width:62ch;}
-  .pod-soon-badge{display:inline-flex;align-items:center;gap:9px;font-family:var(--mono);font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--paper);border:1px solid rgba(247,243,233,.32);padding:7px 13px;border-radius:2px;margin-bottom:26px;}
+  .pod-soon-badge{display:inline-flex;align-items:center;gap:9px;font-family:var(--mono);font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--on-panel);border:1px solid rgba(245,241,247,.32);padding:7px 13px;border-radius:2px;margin-bottom:26px;}
   .pod-soon-badge .dot{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(108,44,145,.4);}
-  .pod-soon-panel h2{font-size:clamp(30px,4.6vw,58px);font-weight:600;color:var(--paper);line-height:1.02;letter-spacing:-.02em;}
+  .pod-soon-panel h2{font-size:clamp(30px,4.6vw,58px);font-weight:600;color:var(--on-panel);line-height:1.02;letter-spacing:-.02em;}
   .pod-soon-panel h2 em{font-style:italic;color:#caa6e0;font-weight:500;}
   .pod-soon-panel .ps-text{font-size:clamp(15.5px,1.7vw,18px);line-height:1.62;color:#ded4e6;margin:22px 0 30px;max-width:56ch;}
   .pod-notify{display:flex;flex-wrap:wrap;gap:12px;max-width:500px;}
-  .pod-notify input{flex:1 1 220px;background:rgba(247,243,233,.08);border:1px solid rgba(247,243,233,.3);color:var(--paper);font-family:var(--sans);font-size:15px;padding:.85em 1em;border-radius:2px;}
+  .pod-notify input{flex:1 1 220px;background:rgba(245,241,247,.08);border:1px solid rgba(245,241,247,.3);color:var(--on-panel);font-family:var(--sans);font-size:15px;padding:.85em 1em;border-radius:2px;}
   .pod-notify input::placeholder{color:#a99cb5;}
   .pod-notify input:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
   .pod-notify button{background:var(--accent);border:1.5px solid var(--accent);color:var(--white);font-family:var(--sans);font-weight:600;font-size:14.5px;padding:.85em 1.4em;border-radius:2px;cursor:pointer;transition:background .2s;white-space:nowrap;}
   .pod-notify button:hover{background:var(--accent-dark);}
   .pod-soon-status{min-height:1.2em;margin:12px 0 0;font-size:13.5px;color:#caa6e0;}
-  .pod-soon-platforms{display:flex;align-items:center;flex-wrap:wrap;gap:10px 18px;margin-top:30px;padding-top:24px;border-top:1px solid rgba(247,243,233,.16);}
+  .pod-soon-platforms{display:flex;align-items:center;flex-wrap:wrap;gap:10px 18px;margin-top:30px;padding-top:24px;border-top:1px solid rgba(245,241,247,.16);}
   .pod-soon-platforms .pl-label{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#a99cb5;}
   .pod-soon-platforms .pl-list{display:flex;flex-wrap:wrap;gap:8px 16px;}
   .pod-soon-platforms .pl-list span{display:inline-flex;align-items:center;gap:7px;font-family:var(--sans);font-weight:600;font-size:13px;color:#ded4e6;opacity:.85;}
@@ -71,63 +71,32 @@
   @media(max-width:520px){.pod-themes-grid{grid-template-columns:1fr;}}
 
   /* guest CTA */
-  .pod-guestcta{display:grid;grid-template-columns:1.4fr 1fr;gap:clamp(24px,4vw,56px);align-items:center;border:1px solid var(--ink);padding:clamp(28px,4vw,52px);background:var(--paper-2);}
+  .pod-guestcta{display:grid;grid-template-columns:1.4fr 1fr;gap:clamp(24px,4vw,56px);align-items:center;border:1px solid var(--line-strong);padding:clamp(28px,4vw,52px);background:var(--paper-2);}
   .pod-guestcta h2{font-size:clamp(24px,3vw,38px);font-weight:600;line-height:1.05;letter-spacing:-.01em;}
   .pod-guestcta p{font-size:15.5px;line-height:1.6;color:var(--ink-soft);margin:14px 0 0;max-width:52ch;}
   .pod-guestcta-actions{display:flex;flex-direction:column;gap:12px;}
   @media(max-width:760px){.pod-guestcta{grid-template-columns:1fr;}}
 </style>
+<link rel="stylesheet" href="assets/night.css?v=4" />
 </head>
 <body>
 <a class="skip" href="#main">Μετάβαση στο περιεχόμενο</a>
 
-<!-- MASTHEAD -->
-<header class="masthead">
-  <div class="wrap">
-    <div class="masthead-inner">
-      <div class="mast-edition">
-        <b>Ανεξάρτητη Επιθεώρηση</b><br />
-        Τοπική Αυτοδιοίκηση<br />
-        &amp; Έξυπνες Πόλεις
-      </div>
-      <a class="mast-logo" href="index.html" aria-label="City Talks — αρχική">
-        <img src="public/logo/city-talks-logo-purple.png" alt="City Talks — λογότυπο" width="600" height="150" decoding="async" />
-      </a>
-      <div class="mast-right">
-        <p class="mast-sub">«Ας μιλήσουμε για τους Δήμους.»</p>
-        <button class="burger" id="burger" aria-label="Άνοιγμα μενού" aria-expanded="false" aria-controls="navlinks">
-          <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
-        </button>
-      </div>
-    </div>
-  </div>
+<!-- HEADER -->
+<header class="ct-nav" id="top">
+  <a class="ct-logo" href="index.html" aria-label="City Talks — αρχική"><img src="public/logo/city-talks-logo-white.png" alt="City Talks" width="600" height="150" decoding="async" /></a>
+  <nav class="navlinks" id="navlinks" aria-label="Κύρια πλοήγηση">
+    <a href="opinions.html">Απόψεις</a>
+    <a href="smart-cities.html">Smart Cities</a>
+    <a href="arthrografoi.html">Αρθρογράφοι</a>
+    <a href="podcasts.html" aria-current="page">Podcasts</a>
+    <a class="ct-menu-cta" href="steile-apopsi.html">Στείλε άποψη</a>
+    <div class="nav-mobile-foot">info@city-talks.gr</div>
+  </nav>
+  <a class="ct-pill" href="steile-apopsi.html">Στείλε άποψη <span aria-hidden="true">→</span></a>
+  <button class="burger" id="burger" type="button" aria-label="Άνοιγμα μενού" aria-expanded="false" aria-controls="navlinks">Μενού <i aria-hidden="true"><b></b><b></b></i></button>
 </header>
-
-<!-- STICKY NAV -->
-<nav class="mainnav" id="top">
-  <div class="wrap">
-    <div class="navlinks" id="navlinks">
-      <a href="opinions.html">Opinions</a>
-      <a href="smart-cities.html">Smart Cities</a>
-      <a href="arthrografoi.html">Αρθρογράφοι</a>
-      <a href="steile-apopsi.html">Let's Talk</a>
-      <a href="podcasts.html" aria-current="page">Podcasts</a>
-      <div class="nav-mobile-cta">
-        <a class="btn btn--accent" href="steile-apopsi.html">Στείλε άποψη</a>
-      </div>
-      <div class="nav-mobile-foot">info@city-talks.gr</div>
-    </div>
-    <div class="nav-cta">
-      <a class="btn btn--accent" href="steile-apopsi.html">
-        Στείλε άποψη
-        <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-      </a>
-    </div>
-  </div>
-</nav>
-<button class="nav-close" id="navclose" aria-label="Κλείσιμο μενού">
-  <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
-</button>
+<button class="nav-close" id="navclose" type="button" aria-label="Κλείσιμο μενού"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg></button>
 <div class="scrim" id="scrim"></div>
 
 <main id="main">
