@@ -30,13 +30,13 @@
 <style>
 :root{
   /* page surface (changes per theme) */
-  --page:#100817;            /* «Μωβ νύχτα»: deep aubergine */
-  --page-2:#170d21;
-  --page-rgb:16,8,23;
-  --shade:12,5,18;           /* tint used to darken photos */
+  --page:#241636;            /* «Μωβ νύχτα»: aubergine */
+  --page-2:#2e1d44;
+  --page-rgb:36,22,54;
+  --shade:22,12,34;          /* tint used to darken photos */
   --edge:var(--page);        /* colour photos fade into at their edges */
-  --glow-1:rgba(108,44,145,.34);
-  --glow-2:rgba(185,139,224,.14);
+  --glow-1:rgba(150,80,205,.42);
+  --glow-2:rgba(205,165,240,.20);
   /* text on the page */
   --fg:#f5f1f7;
   --fg-2:rgba(245,241,247,.64);
@@ -115,7 +115,7 @@ body.menu-open{overflow:hidden}
 
 /* ---------- HERO: the writers ---------- */
 .hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;padding:110px 0 70px;
-  background:radial-gradient(60% 70% at 78% 45%,rgba(108,44,145,.38),transparent 70%),radial-gradient(40% 50% at 10% 90%,rgba(185,139,224,.10),transparent 70%),var(--page)}
+  background:radial-gradient(60% 70% at 78% 45%,rgba(150,80,205,.45),transparent 70%),radial-gradient(45% 55% at 10% 90%,rgba(205,165,240,.16),transparent 70%),var(--page)}
 .hero-grid{position:relative;z-index:2;width:100%;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(30px,5vw,90px);align-items:center}
 .hero-kicker{color:var(--fg-2);margin-bottom:26px;display:flex;align-items:center;gap:14px}
 .hero-kicker::before{content:"";width:34px;height:1px;background:var(--fg-3)}
@@ -129,8 +129,7 @@ body.menu-open{overflow:hidden}
 .hero-foot{position:absolute;z-index:2;left:0;right:0;bottom:0;height:1px;background:var(--line)}
 
 /* portrait wall */
-.wall{position:relative;height:min(78vh,760px);display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(10px,1.2vw,18px);
-  -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 12%,#000 88%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 12%,#000 88%,transparent 100%)}
+.wall{position:relative;height:min(78vh,760px);display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(10px,1.2vw,18px);}
 .wall-col{display:flex;flex-direction:column;gap:clamp(10px,1.2vw,18px);will-change:transform}
 .wall-col:nth-child(1){padding-top:12%}
 .wall-col:nth-child(2){padding-top:0}
@@ -139,14 +138,12 @@ body.menu-open{overflow:hidden}
 .wall-col:nth-child(2) > div{animation-duration:11s;animation-direction:alternate-reverse}
 .wall-col:nth-child(3) > div{animation-duration:10s}
 @keyframes float{from{transform:translateY(-14px)}to{transform:translateY(14px)}}
-.person{position:relative;display:block;aspect-ratio:3/4;border-radius:6px;overflow:hidden;background:#1c1226;
+.person{position:relative;display:block;aspect-ratio:3/4;border-radius:6px;overflow:hidden;background:var(--page-2);box-shadow:0 18px 50px -20px rgba(0,0,0,.55);
   opacity:0;transform:translateY(50px) scale(.97);animation:up 1.6s var(--ease) forwards}
 .person figure{height:100%}
-.person img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.08) brightness(.92);transition:filter 1s var(--ease),transform 1.4s var(--ease)}
-.person::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(160deg,rgba(108,44,145,.42),rgba(108,44,145,.18) 60%,rgba(40,14,60,.3));opacity:1;transition:opacity 1s var(--ease)}
-.person::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(0deg,rgba(var(--shade),.92) 0%,rgba(var(--shade),.25) 42%,transparent 60%)}
-.person:hover img,.person:focus-visible img{filter:grayscale(0) contrast(1.02);transform:scale(1.05)}
-.person:hover::before,.person:focus-visible::before{opacity:0}
+.person img{width:100%;height:100%;object-fit:cover;object-position:50% 22%;transition:transform 1.4s var(--ease)}
+.person::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(0deg,rgba(var(--shade),.88) 0%,rgba(var(--shade),.35) 26%,transparent 44%)}
+.person:hover img,.person:focus-visible img{transform:scale(1.04)}
 .person figcaption{position:absolute;z-index:2;left:14px;right:14px;bottom:13px}
 .person strong{display:block;font-weight:400;font-size:clamp(13px,1.05vw,16px);letter-spacing:-.01em;line-height:1.2}
 .person span{display:block;color:var(--fg-2);font-size:clamp(10.5px,.8vw,12px);line-height:1.35;margin-top:4px}
