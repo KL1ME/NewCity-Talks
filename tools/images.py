@@ -86,6 +86,9 @@ def rewrite_page(path: Path) -> bool:
     main_at = src.find("<main")
     masthead_end = src.find("</header>")
     first_content_done = False
+    # Everything inside the page's hero section (<section class="hero ...">) is above the fold.
+    hero_start = src.find('<section class="hero')
+    hero_end = src.find("</section>", hero_start) if hero_start != -1 else -1
 
     def fix(m: re.Match) -> str:
         nonlocal first_content_done
@@ -104,7 +107,7 @@ def rewrite_page(path: Path) -> bool:
         line_start = src.rfind("\n", 0, pos)
         context = src[line_start:pos]
         in_masthead = pos < masthead_end
-        in_hero = 'class="hb ' in context
+        in_hero = 'class="hb ' in context or hero_start < pos < hero_end
         is_first = main_at != -1 and pos > main_at and not first_content_done and "logo" not in url
         if is_first:
             first_content_done = True
